@@ -1,0 +1,1 @@
+Fixed a ``ValueError`` in `sunpy.map.CompositeMap.add_map` when adding a map to a composite map that had been emptied with `~sunpy.map.CompositeMap.remove_map`.
